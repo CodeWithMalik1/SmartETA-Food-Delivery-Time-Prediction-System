@@ -1,6 +1,13 @@
 🍔 SmartETA – Food Delivery Time Prediction System
 
 🚀 SmartETA is an AI-powered food delivery time prediction system that estimates accurate delivery times using machine learning models. It leverages real-world factors such as weather, distance, preparation time, and order details to improve ETA (Estimated Time of Arrival
+## 🌟 Project Demo
+
+🚀 **Experience the AI-powered Food Delivery Time Prediction System live:**
+
+👉 **🔗 [SmartETA Live Demo](https://smarteta-food-delivery-time-prediction-system-csbjk4n9n84hw674.streamlit.app/)**
+
+💡 *Get instant delivery time predictions based on real-world factors!*
 
 📌 Project Overview
 
